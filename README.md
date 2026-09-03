@@ -17,4 +17,5 @@ This program is a simple weight and balance calculator for the Piper Cherokee PA
 | Maximum Ramp Weight | 2,400 lb |
 | Maximum Fuel | 50 US Gallons |
 
-There is a little bit of error prevention built in, such as giving an error when a user types in an invalid response, but it is not bulletproof. It meets the requirements of the project along with the extra credit condition of having a message appear when the program begins and ends.
+There is a little bit of error prevention built in, such as giving an error when a user types in an invalid response, but it is not bulletproof. One should be careful to include redundancy into programs like this. It meets the requirements of the project along with the extra credit condition of having a message appear when the program begins and ends. 
+
